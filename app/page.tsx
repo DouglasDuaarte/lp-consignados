@@ -675,15 +675,7 @@ export default function Home() {
               </div>
               <span className="text-white font-bold text-sm">LTT Advocacia</span>
             </div>
-            <p className="text-xs font-semibold text-gray-300 mb-1">
-              Luiz Terra &amp; Tassinari Advocacia
-            </p>
-            <p className="text-xs text-gray-500 mb-3">Sociedade OAB/RS nº 10.236</p>
-            <ul className="text-xs text-gray-400 space-y-0.5">
-              <li>Alex Souza Lopes — OAB/RS nº 87.399</li>
-              <li>Luiz Felipe Terra — OAB/RS nº 100.618</li>
-              <li>Matheus Tassinari — OAB/RS nº 115.963</li>
-            </ul>
+            <p className="text-xs text-gray-500">OAB/RS nº 10.236</p>
           </div>
 
           {/* Endereço e contato */}
@@ -692,7 +684,7 @@ export default function Home() {
               Contato
             </h3>
             <address className="not-italic text-xs text-gray-400 space-y-1 leading-relaxed">
-              <p>Rua Barão do Gravataí, 238 - Sala 406</p>
+              <p>Rua Barão do Gravataí, 238</p>
               <p>Menino Deus — Porto Alegre/RS</p>
               <p>CEP 90050-330</p>
               <p className="mt-2">
@@ -707,10 +699,10 @@ export default function Home() {
               </p>
               <p>
                 <a
-                  href="mailto:contato@lttadvocacia.com.br"
+                  href="mailto:meusoldoprotegido@lttadvocacia.com.br"
                   className="hover:text-brand-yellow transition"
                 >
-                  contato@lttadvocacia.com.br
+                  meusoldoprotegido@lttadvocacia.com.br
                 </a>
               </p>
             </address>
