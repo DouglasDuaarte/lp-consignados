@@ -50,7 +50,7 @@ export default function Home() {
   // Financial info
   const [remuneracaoBruta, setRemuneracaoBruta] = useState("")
   const [discountItems, setDiscountItems] = useState([{ descricao: "", valor: "" }])
-  const [mesesOcorrendo, setMesesOcorrendo] = useState("12")
+  const [mesesOcorrendo] = useState("12")
 
   // Derived calculations
   const totalDesc = discountItems.reduce((acc, item) => acc + parseBRL(item.valor), 0)
@@ -133,6 +133,7 @@ export default function Home() {
             background: "radial-gradient(ellipse at 38% 62%, #1a3c78 0%, #0a1929 70%)",
           }}
         >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/militar.png"
             alt=""
